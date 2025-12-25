@@ -1,32 +1,59 @@
-# Python Network Monitoring Tool
+# 📡 Python Network Monitoring Tool
 
-This project is a Python-based network monitoring tool designed to check device availability and response time using ICMP ping.
+This project is a **Python-based network monitoring tool** designed to check device availability and measure response time using **ICMP (ping)**.
 
-## Features
-- Monitors multiple devices
-- Displays UP/DOWN status
-- Measures response time in milliseconds
-- Logs monitoring results with timestamps
-- Supports continuous monitoring
+---
 
-## Technologies Used
-- Python
-- ICMP (Ping)
-- Subprocess module
-- File handling
+## 🧠 Project Overview
+The tool reads a list of IP addresses or hostnames, checks their reachability, measures latency, and logs results with timestamps.  
+It simulates **basic network monitoring tasks** performed by network administrators and NOC engineers.
 
-## Use Case
-This tool simulates basic network monitoring functionality used by network administrators to monitor device connectivity.
+---
 
-## Note on Simulation Environment
-Packet Tracer networks are isolated simulations and cannot be reached from the host operating system. Public IPs were used to validate the monitoring functionality.
+## 🚀 Features
+- 🖥️ Monitors multiple network devices
+- ✅ Displays device status (UP / DOWN)
+- ⏱️ Measures response time in milliseconds
+- 📝 Logs monitoring results with timestamps
+- 🔁 Supports continuous monitoring at fixed intervals
 
-## Skills Demonstrated
-- Network monitoring concepts
-- Python automation
-- Troubleshooting
-- Logging and analysis
+---
 
-## Author
-Anandakumar Dilukshan
- 
+## 🧰 Technologies Used
+- 🐍 Python
+- 🌐 ICMP (Ping)
+- ⚙️ `subprocess` module
+- 📂 File handling
+- ⏲️ Time & Date modules
+
+---
+
+## 📌 Use Case
+This tool simulates a **basic network monitoring system** used by network administrators to:
+- Detect device downtime
+- Monitor latency
+- Maintain connectivity logs
+- Perform troubleshooting
+
+---
+
+## ⚠️ Note on Simulation Environment
+Cisco Packet Tracer networks are **isolated simulations** and cannot be accessed from the host operating system.  
+Public IP addresses (e.g., `8.8.8.8`, `1.1.1.1`) were used to validate monitoring functionality.
+
+---
+
+## 🎯 Skills Demonstrated
+- 📡 Network monitoring fundamentals
+- 🐍 Python automation for networking
+- 🔍 Troubleshooting connectivity issues
+- 📝 Logging and result analysis
+- 🧠 Practical NetOps concepts
+
+---
+
+## 👨‍💻 Author
+**Anandakumar Dilukshan**
+
+---
+
